@@ -1,7 +1,7 @@
-# PIXORA — Download
+# Flickino — Download
 
-PIXORA video editor app (Android) download page.
+Flickino video editor app (Android) download page.
 
 Live site: https://rriyadkhan985-glitch.github.io/pixora-download/
 
-APK: see Releases (v1.40.0).
+APK: see Releases (v1.43.0).
